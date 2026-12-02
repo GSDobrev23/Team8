@@ -1,0 +1,149 @@
+﻿@* *@
+@*     <style> *@
+@* *@
+@*         h1 { *@
+@*             font-family: Calibri, serif; *@
+@*             font-size: 50px; *@
+@*             animation: animation 4s infinite; *@
+@*         } *@
+@* *@
+@*         h1 { *@
+@*     animation: animation 2s infinite alternate; *@
+@* } *@
+@* *@
+@* @@keyframes animation { *@
+@*     0% { *@
+@*         text-shadow: 0 0 10px #f1e1e9, 0 0 20px #e879b0; *@
+@*     } *@
+@* *@
+@*     100% { *@
+@*         text-shadow: 0 0 10px #fb59b0, 0 0 20px #ff1493; *@
+@*     } *@
+@* } *@
+@*     body { *@
+@*         background-image: url('https://images.pexels.com/photos/7171398/pexels-photo-7171398.jpeg?h=1000&w=1500&fit=crop'); *@
+@*         background-size: cover; *@
+@*         background-position: center; *@
+@*         background-repeat: no-repeat; *@
+@*         background-attachment: fixed; *@
+@*         background-color: #fbe1f2; *@
+@*         font-family: Calibri, serif; *@
+@*         color: #51464a; *@
+@*         font-family: Segoe UI, sans-serif;  *@
+@*         max-width: 900px; margin: 40px auto; *@
+@*     } *@
+@*     table { *@
+@*         width: 100%; border-collapse: collapse; *@
+@*         margin: 45px auto; *@
+@*         background-color: #ffffff; *@
+@*         border-radius: 14px; *@
+@*         overflow: hidden; *@
+@*         box-shadow: 0 5px 20px rgba(100, 70, 75, 0.08); *@
+@*     } *@
+@*     th { *@
+@*         padding: 10px; border-bottom: 1px solid #ddd; text-align: left; *@
+@*         background-color: #f1abd8; *@
+@*         color: white; *@
+@*         *@
+@*         font-size: 15px; *@
+@*         font-weight: bold; *@
+@*     } *@
+@*     td { *@
+@*         padding: 10px; border-bottom: 1px solid #ddd; text-align: left; *@
+@*          *@
+@*         font-size: 14px; *@
+@*     } *@
+@*     .msg { padding: 10px; background: #eef6ff; border: 1px solid #b6d4fe; border-radius: 6px; } *@
+@*     .free { color: green; } *@
+@*     .taken { color: #c00; } *@
+@*     button { padding: 6px 14px; cursor: pointer; } *@
+@* *@
+@*     .navbar { *@
+@*         background-color: #f8cee9; *@
+@*         padding: 18px 35px; *@
+@*         display: flex; *@
+@*         justify-content: space-between; *@
+@*         align-items: center; *@
+@*         border-bottom: 1px solid #e5dada; *@
+@*     } *@
+@* *@
+@*     .navbar-brand { *@
+@*         font-size: 22px; *@
+@*         font-weight: bold; *@
+@*         color: #65565a; *@
+@*         text-decoration: none; *@
+@*     } *@
+@* *@
+@*     .navbar-links { *@
+@*         display: flex; *@
+@*         align-items: center; *@
+@*         gap: 25px; *@
+@*     } *@
+@* *@
+@*     .navbar-links a { *@
+@*         color: #65565a; *@
+@*         text-decoration: none; *@
+@*         font-weight: bold; *@
+@*         font-size: 15px; *@
+@*         transition: color 0.2s; *@
+@*     } *@
+@* *@
+@*     .navbar-links a:hover { *@
+@*         color: #b47d91; *@
+@*     } *@
+@*     .book-cover { *@
+@*         width: 35px; *@
+@*         height: 45px; *@
+@*         object-fit: cover; *@
+@*         border-radius: 4px; *@
+@*         vertical-align: middle; *@
+@*         margin-right: 10px; *@
+@*     } *@
+@* *@
+@*     </style> *@
+
+@model IReadOnlyList<Book>
+@{
+    ViewData["Title"] = "Книги";
+}
+
+@if (TempData["Message"] is string message)
+{
+    <p class="msg">@message</p>
+}
+
+<table>
+    <thead>
+    <tr><th>№</th><th>Заглавие</th><th>Автор</th><th>Статус</th><th></th></tr>
+    </thead>
+    <tbody>
+    @foreach (var book in Model)
+    {
+        <tr>
+            <td>@book.Id</td>
+            <td>
+                <img src="@book.Image" class="book-cover" />
+                @book.Title
+            </td>
+            <td>@book.Author</td>
+            <td class="@(book.IsBorrowed ? "taken" : "free")">
+                @(book.IsBorrowed ? "Заета" : "Налична")
+            </td>
+            <td>
+                @if (book.IsBorrowed)
+                {
+                    <form asp-action="Return" asp-route-id="@book.Id" method="post">
+                        <button type="submit">Върни</button>
+                    </form>
+                }
+                else
+                {
+                    <form asp-action="Borrow" asp-route-id="@book.Id" method="post">
+                        <button type="submit">Заеми</button>
+                    </form>
+                }
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
