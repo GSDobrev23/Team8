@@ -1,6 +1,5 @@
 ﻿using SchoolLibrary.Data.Repositories;
 using SchoolLibrary.Services;
-using SchoolLibrary.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
