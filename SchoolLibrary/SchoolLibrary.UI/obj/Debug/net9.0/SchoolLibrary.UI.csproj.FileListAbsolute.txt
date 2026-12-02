@@ -1,0 +1,134 @@
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.exe
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.deps.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.runtimeconfig.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfoInputs.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfo.cs
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.CoreCompileInputs.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\refint\SchoolLibrary.UI.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.genruntimeconfig.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\ref\SchoolLibrary.UI.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.AssemblyReference.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLi.4E0FC535.Up2Date
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.staticwebassets.endpoints.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\scopedcss\bundle\SchoolLibrary.UI.styles.css
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets\msbuild.SchoolLibrary.UI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets\msbuild.SchoolLibrary.UI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets\msbuild.build.SchoolLibrary.UI.props
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SchoolLibrary.UI.props
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SchoolLibrary.UI.props
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.staticwebassets.endpoints.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.exe
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.deps.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.runtimeconfig.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.AssemblyReference.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfoInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.sourcelink.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\scopedcss\bundle\SchoolLibrary.UI.styles.css
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLi.4E0FC535.Up2Date
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\refint\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.genruntimeconfig.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\ref\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.staticwebassets.endpoints.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.exe
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.deps.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.runtimeconfig.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.AssemblyReference.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfoInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.sourcelink.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\scopedcss\bundle\SchoolLibrary.UI.styles.css
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLi.4E0FC535.Up2Date
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\refint\SchoolLibrary.UI.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.genruntimeconfig.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\ref\SchoolLibrary.UI.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.staticwebassets.endpoints.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.exe
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.deps.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.runtimeconfig.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\bin\Debug\net9.0\SchoolLibrary.Service.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.AssemblyReference.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfoInputs.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.AssemblyInfo.cs
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.RazorAssemblyInfo.cs
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.sourcelink.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\scopedcss\bundle\SchoolLibrary.UI.styles.css
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLi.4E0FC535.Up2Date
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\refint\SchoolLibrary.UI.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\SchoolLibrary.UI.genruntimeconfig.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.UI\obj\Debug\net9.0\ref\SchoolLibrary.UI.dll
