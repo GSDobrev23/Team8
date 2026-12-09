@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using SchoolLibrary.Data;
 using SchoolLibrary.Data.Repositories;
-using SchoolLibrary.Services;
+using SchoolLibrary.Service;
 
 var builder = WebApplication.CreateBuilder(args);
 

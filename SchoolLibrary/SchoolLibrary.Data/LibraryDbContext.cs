@@ -11,6 +11,12 @@ public class LibraryDbContext : DbContext
     public DbSet<Reader> Readers { get; set; } = null!;
     public DbSet<Loan> Loans { get; set; } = null!;
 
+    public LibraryDbContext(DbContextOptions<LibraryDbContext> options)
+        : base(options)
+    {
+        
+    }
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         // Правила за Genre

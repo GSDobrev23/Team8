@@ -1,36 +1,32 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using SchoolLibrary.Services;
+using SchoolLibrary.Service;
 
 namespace SchoolLibrary.UI.Controllers;
 
 public class BooksController : Controller
 {
-    private readonly BookService _service;
+    private readonly BookService _bookService;
 
-    public BooksController(BookService service)
+    public BooksController(BookService bookService)
     {
-        _service = service;
+        _bookService = bookService;
     }
 
-    public IActionResult Index()
+    public IActionResult Index(string? search)
     {
-        var books = _service.GetAllBooks();
+        var books = _bookService.SearchBooks(search);
+        ViewBag.Search = search;
         return View(books);
     }
 
-    [HttpPost]
-    [ValidateAntiForgeryToken]
-    public IActionResult Borrow(int id)
+    public IActionResult Details(int id)
     {
-        TempData["Message"] = _service.BorrowBook(id);
-        return RedirectToAction(nameof(Index));
-    }
+        var book = _bookService.GetBook(id);
+        if (book == null)
+        {
+            return NotFound();
+        }
 
-    [HttpPost]
-    [ValidateAntiForgeryToken]
-    public IActionResult Return(int id)
-    {
-        TempData["Message"] = _service.ReturnBook(id);
-        return RedirectToAction(nameof(Index));
+        return View(book);
     }
 }

@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using SchoolLibrary.Data.Models;
 
-namespace SchoolLibrary.Data;
+namespace SchoolLibrary.Data.Repositories;
 
 public class EfBookRepository : IBookRepository
 {
