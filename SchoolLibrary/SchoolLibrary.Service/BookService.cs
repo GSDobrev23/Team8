@@ -1,68 +1,149 @@
 ﻿using SchoolLibrary.Data.Models;
 using SchoolLibrary.Data.Repositories;
 
-namespace SchoolLibrary.Services
+namespace SchoolLibrary.Services;
+
+public class BookService
 {
-    public class BookService
+    private readonly IBookRepository bookRepository;
+    private readonly IGenreRepository genreRepository;
+
+    public BookService(
+        IBookRepository bookRepository,
+        IGenreRepository genreRepository)
     {
-        private readonly IBookRepository repository;
+        this.bookRepository = bookRepository;
+        this.genreRepository = genreRepository;
+    }
 
-        // Конструктор, който приема интерфейса на хранилището като параметър
-        public BookService(IBookRepository repository)
+    // Остава от Етап 2
+    public IReadOnlyList<BookListItem> SearchBooks(string? search)
+    {
+        return bookRepository.GetList(search);
+    }
+
+    // Остава от Етап 2
+    public Book? GetBook(int id)
+    {
+        return bookRepository.GetById(id);
+    }
+
+    // Ново за Етап 3
+    public OperationResult Create(
+        string title,
+        string author,
+        int year,
+        int totalCopies,
+        int genreId)
+    {
+        var validation = ValidateBook(
+            title,
+            author,
+            year,
+            totalCopies,
+            genreId);
+
+        if (!validation.Success)
+            return validation;
+
+        Book book = new()
         {
-            this.repository = repository;
+            Title = title.Trim(),
+            Author = author.Trim(),
+            Year = year,
+            TotalCopies = totalCopies,
+            GenreId = genreId
+        };
+
+        bookRepository.Add(book);
+
+        return OperationResult.Ok("Книгата е добавена успешно.");
+    }
+
+    public OperationResult Update(
+        int id,
+        string title,
+        string author,
+        int year,
+        int totalCopies,
+        int genreId)
+    {
+        Book? book = bookRepository.GetById(id);
+
+        if (book == null)
+            return OperationResult.Fail("Книгата не е намерена.");
+
+        var validation = ValidateBook(
+            title,
+            author,
+            year,
+            totalCopies,
+            genreId);
+
+        if (!validation.Success)
+            return validation;
+
+        int activeLoans = bookRepository.CountActiveLoans(id);
+
+        if (totalCopies < activeLoans)
+        {
+            return OperationResult.Fail(
+                $"Книгата има {activeLoans} активни заемания.");
         }
 
-        // Метод за извеждане на всички книги
-        public IReadOnlyList<Book> GetAllBooks()
+        book.Title = title.Trim();
+        book.Author = author.Trim();
+        book.Year = year;
+        book.TotalCopies = totalCopies;
+        book.GenreId = genreId;
+
+        bookRepository.Update(book);
+
+        return OperationResult.Ok("Книгата е редактирана успешно.");
+    }
+
+    public OperationResult Delete(int id)
+    {
+        Book? book = bookRepository.GetById(id);
+
+        if (book == null)
+            return OperationResult.Fail("Книгата не е намерена.");
+
+        int activeLoans = bookRepository.CountActiveLoans(id);
+
+        if (activeLoans > 0)
         {
-            return repository.GetAll();
+            return OperationResult.Fail(
+                "Книгата има невърнати заемания.");
         }
 
-        // Метод за заемане на книга по ID
-        public string BorrowBook(int id)
-        {
-            Book? book = repository.GetById(id);
+        bookRepository.Delete(book);
 
-            // Проверка дали книгата съществува в базата/паметта
-            if (book == null)
-            {
-                return "Книгата не е намерена.";
-            }
+        return OperationResult.Ok("Книгата е изтрита успешно.");
+    }
 
-            // Проверка дали книгата вече е заета от друг читател
-            if (book.IsBorrowed)
-            {
-                return "Книгата вече е заета.";
-            }
+    private OperationResult ValidateBook(
+        string title,
+        string author,
+        int year,
+        int totalCopies,
+        int genreId)
+    {
+        if (string.IsNullOrWhiteSpace(title))
+            return OperationResult.Fail("Заглавието е задължително.");
 
-            // Отбелязване на книгата като заета
-            book.IsBorrowed = true;
+        if (string.IsNullOrWhiteSpace(author))
+            return OperationResult.Fail("Авторът е задължителен.");
 
-            return "Книгата е заета успешно.";
-        }
+        if (year < 1450 || year > DateTime.Now.Year)
+            return OperationResult.Fail("Невалидна година.");
 
-        // Метод за връщане на книга по ID
-        public string ReturnBook(int id)
-        {
-            Book? book = repository.GetById(id);
+        if (totalCopies < 1)
+            return OperationResult.Fail("Трябва да има поне 1 копие.");
 
-            // Проверка дали книгата съществува
-            if (book == null)
-            {
-                return "Книгата не е намерена.";
-            }
+        if (genreRepository.GetById(genreId) == null)
+            return OperationResult.Fail("Избраният жанр не съществува.");
 
-            // Проверка дали книгата изобщо е била заета преди това
-            if (!book.IsBorrowed)
-            {
-                return "Книгата не е заета.";
-            }
-
-            // Отбелязване на книгата като свободна/налична
-            book.IsBorrowed = false;
-
-            return "Книгата е върната успешно.";
-        }
+        return OperationResult.Ok(string.Empty);
     }
 }

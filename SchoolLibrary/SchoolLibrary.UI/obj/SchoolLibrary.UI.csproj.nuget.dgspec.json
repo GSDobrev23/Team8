@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj": {}
+    "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+    "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "projectUniqueName": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
         "projectName": "SchoolLibrary.Data",
-        "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
-        "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
+        "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "packagesPath": "C:\\Users\\GKNedyalkov23\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\GKNedyalkov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -24,7 +24,6 @@
         },
         "frameworks": {
           "net9.0": {
-            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -39,12 +38,23 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
-          "framework": "net9.0",
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -61,21 +71,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\Asus\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
+    "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj",
+        "projectUniqueName": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj",
         "projectName": "SchoolLibrary.Service",
-        "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj",
-        "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\obj\\",
+        "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj",
+        "packagesPath": "C:\\Users\\GKNedyalkov23\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\GKNedyalkov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -85,11 +95,10 @@
         },
         "frameworks": {
           "net9.0": {
-            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-                "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+              "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+                "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
               }
             }
           }
@@ -104,11 +113,10 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
-          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -126,21 +134,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\Asus\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj": {
+    "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
+        "projectUniqueName": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
         "projectName": "SchoolLibrary.UI",
-        "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
-        "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\obj\\",
+        "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
+        "packagesPath": "C:\\Users\\GKNedyalkov23\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\GKNedyalkov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -150,14 +158,13 @@
         },
         "frameworks": {
           "net9.0": {
-            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-                "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+              "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+                "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
               },
-              "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
-                "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj"
+              "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
+                "projectPath": "C:\\Users\\GKNedyalkov23\\Documents\\project\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj"
               }
             }
           }
@@ -172,11 +179,10 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
-          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -197,7 +203,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\Asus\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -7,7 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 
-builder.Services.AddSingleton<IBookRepository, InMemoryBookRepository>();
+builder.Services.AddSingleton<IBookRepository, EfBookRepository>();
 builder.Services.AddSingleton(sp => new BookService(sp.GetRequiredService<IBookRepository>()));
 
 var app = builder.Build();
