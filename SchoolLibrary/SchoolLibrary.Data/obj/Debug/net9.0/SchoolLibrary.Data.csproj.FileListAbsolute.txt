@@ -1,0 +1,47 @@
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfoInputs.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfo.cs
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.CoreCompileInputs.cache
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.deps.json
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\DBDimitrov23\RiderProjects\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.deps.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfoInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.sourcelink.json
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Doni Dimitrov\Project\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.deps.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfoInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfo.cs
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.sourcelink.json
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Music\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.deps.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfoInputs.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfo.cs
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.sourcelink.json
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
+C:\Users\Asus\Documents\11-v-student-work\Students\Daria Larichkina\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll
