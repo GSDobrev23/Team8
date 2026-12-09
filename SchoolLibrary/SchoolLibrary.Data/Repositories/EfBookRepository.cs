@@ -5,20 +5,22 @@ namespace SchoolLibrary.Data.Repositories;
 
 public class EfBookRepository : IBookRepository
 {
-    private readonly LibraryDbContext _context;
+    private readonly LibraryDbContext context;
 
     public EfBookRepository(LibraryDbContext context)
     {
-        _context = context;
+        this.context = context;
     }
 
     public List<BookListItem> GetList(string? search)
     {
-        var query = _context.Books.AsQueryable();
+        var query = context.Books.AsQueryable();
 
         if (!string.IsNullOrWhiteSpace(search))
         {
-            query = query.Where(b => b.Title.Contains(search) || b.Author.Contains(search));
+            query = query.Where(b =>
+                b.Title.Contains(search) ||
+                b.Author.Contains(search));
         }
 
         return query
@@ -31,15 +33,41 @@ public class EfBookRepository : IBookRepository
                 Year = b.Year,
                 GenreName = b.Genre.Name,
                 TotalCopies = b.TotalCopies,
-                AvailableCopies = b.TotalCopies - b.Loans.Count(l => l.ReturnDate == null)
+                AvailableCopies = b.TotalCopies -
+                                  b.Loans.Count(l => l.ReturnDate == null)
             })
             .ToList();
     }
 
     public Book? GetById(int id)
     {
-        return _context.Books
+        return context.Books
             .Include(b => b.Genre)
+            .Include(b => b.Loans)
             .FirstOrDefault(b => b.Id == id);
+    }
+
+    public void Add(Book book)
+    {
+        context.Books.Add(book);
+        context.SaveChanges();
+    }
+
+    public void Update(Book book)
+    {
+        context.SaveChanges();
+    }
+
+    public void Delete(Book book)
+    {
+        context.Books.Remove(book);
+        context.SaveChanges();
+    }
+
+    public int CountActiveLoans(int bookId)
+    {
+        return context.Loans.Count(l =>
+            l.BookId == bookId &&
+            l.ReturnDate == null);
     }
 }
