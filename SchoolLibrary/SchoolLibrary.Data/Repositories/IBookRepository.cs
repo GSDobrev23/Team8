@@ -1,10 +1,9 @@
-﻿namespace SchoolLibrary.Data.Repositories;
 using SchoolLibrary.Data.Models;
-using System.Collections.Generic;
+
+namespace SchoolLibrary.Data.Repositories;
 
 public interface IBookRepository
 {
-    IReadOnlyList<Book> GetAll();
-    
-    Book? GetById(int id); 
+    List<BookListItem> GetList(string? search);
+    Book? GetById(int id);
 }
