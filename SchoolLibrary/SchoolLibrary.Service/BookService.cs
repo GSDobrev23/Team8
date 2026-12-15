@@ -1,4 +1,4 @@
-﻿using SchoolLibrary.Data.Models;
+using SchoolLibrary.Data.Models;
 using SchoolLibrary.Data.Repositories;
 
 namespace SchoolLibrary.Services;
@@ -16,19 +16,16 @@ public class BookService
         this.genreRepository = genreRepository;
     }
 
-    // Остава от Етап 2
-    public IReadOnlyList<BookListItem> SearchBooks(string? search)
+    public IReadOnlyList<BookListItem> SearchBooks(BookFilter filter)
     {
-        return bookRepository.GetList(search);
+        return bookRepository.GetList(filter);
     }
 
-    // Остава от Етап 2
     public Book? GetBook(int id)
     {
         return bookRepository.GetById(id);
     }
 
-    // Ново за Етап 3
     public OperationResult Create(
         string title,
         string author,
