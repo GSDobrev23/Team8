@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net9.0": {
       "SchoolLibrary.Data/1.0.0": {
@@ -51,11 +51,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
+      "projectUniqueName": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
       "projectName": "SchoolLibrary.UI",
-      "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
+      "projectPath": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\SchoolLibrary.UI.csproj",
       "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.UI\\obj\\",
+      "outputPath": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.UI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -71,11 +71,11 @@
           "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-              "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+            "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+              "projectPath": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
             },
-            "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
-              "projectPath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj"
+            "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj": {
+              "projectPath": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.Service\\SchoolLibrary.Service.csproj"
             }
           }
         }
@@ -90,7 +90,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net9.0": {
@@ -107,6 +107,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[9.0.23, 9.0.23]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -115,7 +133,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\Asus\\.dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

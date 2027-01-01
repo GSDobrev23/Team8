@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "XtInWBUeVL4=",
+  "dgSpecHash": "mJnOUSD9JBA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Asus\\Documents\\11-v-student-work\\Students\\Daria Larichkina\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Asus\\Videos\\Team8\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512"
+  ],
   "logs": []
 }
